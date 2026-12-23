@@ -1,0 +1,12 @@
+lxml
+discord.py # git+https://github.com/Rapptz/discord.py
+TenGiphPy
+unidecode
+Pillow
+pytz
+dropbox
+asyncpg
+python-dateutil
+beautifulsoup4
+python-dotenv
+flask
